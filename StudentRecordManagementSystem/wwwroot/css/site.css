@@ -1,0 +1,330 @@
+/* ===============================
+   Base HTML and Body Styles
+   =============================== */
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 60px;
+}
+
+/* ===============================
+   Focus Styles for Buttons & Inputs
+   =============================== */
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+    outline: none;
+}
+
+/* ===============================
+   Login Page Styles
+   =============================== */
+.login-container {
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    margin: 100px auto;
+    text-align: center;
+    transition: 0.3s;
+}
+
+    .login-container:hover {
+        transform: scale(1.02);
+    }
+
+    .login-container h2 {
+        color: #0d6efd;
+        margin-bottom: 20px;
+    }
+
+    .login-container .app-title {
+        font-size: 18px;
+        color: #495057;
+        margin-bottom: 15px;
+    }
+
+    .login-container input[type="text"],
+    .login-container input[type="password"] {
+        width: 85%;
+        padding: 10px;
+        margin: 8px 0;
+        border: 1px solid #ced4da;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+
+    .login-container button {
+        width: 90%;
+        padding: 10px;
+        margin-top: 10px;
+        background-color: #0d6efd;
+        border: none;
+        color: white;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+    }
+
+        .login-container button:hover {
+            background-color: #0b5ed7;
+        }
+
+.error {
+    color: #dc3545;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #6c757d;
+}
+
+/* ===============================
+   Student Record Page Styles
+   =============================== */
+.container {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #cfd2d6;
+    margin: 30px auto;
+    max-width: 1100px;
+}
+
+    .container h2 {
+        color: #0d6efd;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+/* Add Student Form */
+form {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+input[type="text"],
+input[type="number"] {
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    width: 140px;
+}
+
+button[type="submit"] {
+    background-color: #198754;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+    button[type="submit"]:hover {
+        background-color: #157347;
+    }
+
+/* Delete Button */
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    .delete-btn:hover {
+        background-color: #b02a37;
+    }
+
+/* Logout Button */
+.logout-link {
+    display: inline-block;
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    float: right;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+    .logout-link:hover {
+        background-color: #0b5ed7;
+    }
+
+/* ===============================
+   Table Styles
+   =============================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: white;
+    box-shadow: 0px 0px 10px #dcdcdc;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #0d6efd;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-weight: 600;
+}
+
+td {
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+tr:hover {
+    background-color: #e9ecef;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* ===============================
+   Edit Page Styles
+   =============================== */
+.edit-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #cfd2d6;
+    width: 400px;
+    margin: 80px auto;
+}
+
+    .edit-container h2 {
+        color: #0d6efd;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .edit-container form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .edit-container label {
+        font-weight: 600;
+        color: #495057;
+        text-align: left;
+    }
+
+    .edit-container input[type="text"],
+    .edit-container input[type="number"] {
+        padding: 8px;
+        border: 1px solid #ced4da;
+        border-radius: 5px;
+        width: 100%;
+    }
+
+    .edit-container button {
+        background-color: #198754;
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+        .edit-container button:hover {
+            background-color: #157347;
+        }
+
+.cancel-link {
+    display: inline-block;
+    background-color: #6c757d;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+    .cancel-link:hover {
+        background-color: #5a6268;
+    }
+
+/* ===============================
+   Responsive Design
+   =============================== */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+        margin: 15px;
+    }
+
+    input[type="text"],
+    input[type="number"] {
+        width: 100%;
+        margin: 6px 0;
+    }
+
+    .logout-link {
+        float: none;
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    .login-container {
+        width: 90%;
+        margin: 50px auto;
+    }
+
+    .edit-container {
+        width: 90%;
+        margin: 50px auto;
+    }
+}

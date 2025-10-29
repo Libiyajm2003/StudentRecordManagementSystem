@@ -1,0 +1,73 @@
+﻿@model IEnumerable<StudentRecordManagementSystem.Models.Student>
+@{
+    var role = Context.Session.GetString("Role");
+}
+
+<h2>Student Records</h2>
+
+@if (role == "Invigilator")
+{
+    <form method="post" asp-action="Add">
+        <input name="Name" placeholder="Name" required />
+        <input name="Maths" placeholder="Maths" type="number" required />
+        <input name="Physics" placeholder="Physics" type="number" required />
+        <input name="Chemistry" placeholder="Chemistry" type="number" required />
+        <input name="English" placeholder="English" type="number" required />
+        <input name="Programming" placeholder="Programming" type="number" required />
+        <button type="submit">Add Student</button>
+    </form>
+}
+
+<table border="1">
+    <tr>
+        <th>Roll No</th>
+        <th>Name</th>
+        <th>Maths</th>
+        <th>Physics</th>
+        <th>Chemistry</th>
+        <th>English</th>
+        <th>Programming</th>
+        @if (role == "Invigilator")
+        {
+            <th>Actions</th>
+        }
+    </tr>
+
+    @foreach (var s in Model)
+    {
+        <tr>
+            <td>@s.RollNumber</td>
+            <td>@s.Name</td>
+            <td>@s.Maths</td>
+            <td>@s.Physics</td>
+            <td>@s.Chemistry</td>
+            <td>@s.English</td>
+            <td>@s.Programming</td>
+
+            @if (role == "Invigilator")
+            {
+                <td>
+
+                    <form method="post" asp-action="Update" style="display:inline;">
+                        <input type="hidden" name="id" value="@s.Id" />
+                        <input type="number" name="Maths" value="@s.Maths" />
+                        <input type="number" name="Physics" value="@s.Physics" />
+                        <input type="number" name="Chemistry" value="@s.Chemistry" />
+                        <input type="number" name="English" value="@s.English"  />
+                        <input type="number" name="Programming" value="@s.Programming" />
+                        <button type="submit">Update</button>
+                    </form>
+                   
+                    <form method="post" asp-action="Delete" style="display:inline;">
+                        <input type="hidden" name="id" value="@s.Id" />
+                        <button type="submit">Delete</button>
+                    </form>
+
+                </td>
+            }
+        </tr>
+    }
+</table>
+
+<br />
+<a asp-controller="Account" asp-action="Logout">Logout</a>

@@ -1,0 +1,75 @@
+﻿@model StudentRecordManagementSystem.Models.Student
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Record</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2; /* Light gray page background */
+            color: #000;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 60%;
+            margin: 50px auto;
+            background-color: #fff; /* White card */
+            padding: 25px 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.15); /* Soft shadow */
+        }
+
+        h2 {
+            text-align: center;
+            color: #000;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid #000;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border: 1px solid #ccc;
+            color: #000; /* All text black */
+            background-color: #fff; /* All cells white */
+        }
+
+        tr:nth-child(even) td {
+            background-color: #f9f9f9; /* Slightly gray alternate row */
+        }
+
+        tr:hover td {
+            background-color: #eaeaea; /* Hover effect */
+        }
+
+        th {
+            font-weight: bold;
+            text-transform: capitalize;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>My Record</h2>
+        <table>
+            <tr><th>Roll Number</th><td>@Model.RollNumber</td></tr>
+            <tr><th>Name</th><td>@Model.Name</td></tr>
+            <tr><th>Maths</th><td>@Model.Maths</td></tr>
+            <tr><th>Physics</th><td>@Model.Physics</td></tr>
+            <tr><th>Chemistry</th><td>@Model.Chemistry</td></tr>
+            <tr><th>English</th><td>@Model.English</td></tr>
+            <tr><th>Programming</th><td>@Model.Programming</td></tr>
+        </table>
+    </div>
+</body>
+</html>
